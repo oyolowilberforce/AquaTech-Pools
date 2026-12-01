@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Products | BlueWave Pool Supplies</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f9fc;
+color:#333;
+}
+
+/* Header */
+header{
+background:#0066cc;
+padding:20px 50px;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav h2{
+color:white;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav ul li a:hover{
+color:#90e0ef;
+}
+
+/* Banner */
+
+.banner{
+background:#0077b6;
+color:white;
+text-align:center;
+padding:70px 20px;
+}
+
+.banner h1{
+font-size:45px;
+margin-bottom:10px;
+}
+
+/* Products */
+
+.products{
+padding:60px 20px;
+}
+
+.product-grid{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:30px;
+}
+
+.card{
+background:white;
+width:280px;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.card h3{
+color:#0077b6;
+padding:15px;
+}
+
+.card p{
+padding:0 15px 20px;
+}
+
+.view-btn{
+display:inline-block;
+background:#0077b6;
+color:white;
+padding:12px 25px;
+margin-bottom:20px;
+text-decoration:none;
+border-radius:5px;
+font-weight:bold;
+}
+
+.view-btn:hover{
+background:#005f99;
+}
+
+/* Footer */
+
+footer{
+background:#023e8a;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:50px;
+}
+
+/* WhatsApp Button */
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+width:60px;
+height:60px;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+font-size:30px;
+text-decoration:none;
+box-shadow:0 5px 10px rgba(0,0,0,.3);
+}
+/* ===========================
+   Responsive Design
+=========================== */
+
+/* Tablets */
+@media (max-width: 992px){
+
+header{
+    padding:15px 20px;
+}
+
+nav{
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.banner h1{
+    font-size:36px;
+}
+
+.product-grid{
+    gap:20px;
+}
+
+.card{
+    width:45%;
+}
+
+}
+
+/* Mobile Phones */
+@media (max-width:768px){
+
+header{
+    padding:15px;
+}
+
+nav{
+    flex-direction:column;
+    text-align:center;
+}
+
+nav ul{
+    flex-direction:column;
+    margin-top:15px;
+}
+
+nav ul li{
+    margin:10px 0;
+}
+
+.banner{
+    padding:40px 15px;
+}
+
+.banner h1{
+    font-size:30px;
+}
+
+.banner p{
+    font-size:16px;
+}
+
+.products{
+    padding:30px 15px;
+}
+
+.product-grid{
+    flex-direction:column;
+    align-items:center;
+}
+
+.card{
+    width:100%;
+    max-width:350px;
+}
+
+footer{
+    padding:15px;
+    font-size:14px;
+}
+
+.whatsapp{
+    width:55px;
+    height:55px;
+    font-size:28px;
+}
+
+}
+
+/* Large Screens */
+@media (min-width:1200px){
+
+.product-grid{
+    max-width:1200px;
+    margin:auto;
+}
+
+.card{
+    width:280px;
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<h2>AquaTech Pools</h2>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="products.html">Products</a></li>
+
+<li><a href="services.html">Services</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section class="banner">
+
+<h1>Our Products</h1>
+
+<p>Browse our wide range of quality swimming pool equipment and accessories.</p>
+
+</section>
+
+<section class="products">
+
+<div class="product-grid">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1560089000-7433a4ebbd64?auto=format&fit=crop&w=800&q=80">
+
+<h3>Swimming Pool Pumps</h3>
+
+<p>High-performance pumps for residential and commercial swimming pools.</p>
+
+<center>
+<a href="pumps.html" class="view-btn">View Pumps</a>
+</center>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1576013551627-0bcb4b6f3b8d?auto=format&fit=crop&w=800&q=80">
+
+<h3>Pool Filters</h3>
+
+<p>Sand filters, cartridge filters and filtration systems.</p>
+
+<center>
+<a href="filters.html" class="view-btn">View Filters</a>
+</center>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=80">
+
+<h3>Cleaning Accessories</h3>
+
+<p>Vacuum heads, brushes, leaf nets and maintenance equipment.</p>
+
+<center>
+<a href="cleaning.html" class="view-btn">View Accessories</a>
+</center>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=800&q=80">
+
+<h3>Pool Chemicals</h3>
+
+<p>Chlorine, pH balancers, algaecides and water treatment products.</p>
+
+<center>
+<a href="chemicals.html" class="view-btn">View Chemicals</a>
+</center>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 BlueWave Pool Supplies | Nairobi, Kenya</p>
+
+</footer>
+
+<a href="https://wa.me/254700123456?text=Hello,%20I%20would%20like%20a%20quotation%20for%20your%20pool%20products."
+class="whatsapp"
+target="_blank">
+
+💬
+
+</a>
+
+</body>
+</html>

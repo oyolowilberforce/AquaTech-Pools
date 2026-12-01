@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pool Chemicals</title>
+
+<style>
+body{font-family:Arial;background:#f4f9fc;margin:0;}
+header{background:#0066cc;color:white;padding:20px;text-align:center;}
+.container{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;padding:40px;}
+.card{width:300px;background:white;border-radius:10px;box-shadow:0 5px 15px #ccc;}
+.card img{width:100%;height:220px;object-fit:cover;}
+.card h3,.card p,.price{text-align:center;padding:10px;}
+.price{font-size:22px;color:#0066cc;font-weight:bold;}
+.btn{display:block;background:#25D366;color:white;text-align:center;padding:12px;text-decoration:none;margin:15px;border-radius:5px;}
+/* ===========================
+   Responsive Design
+=========================== */
+
+/* Tablets */
+@media (max-width: 992px){
+
+header{
+    padding:15px 20px;
+}
+
+nav{
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.banner h1{
+    font-size:36px;
+}
+
+.product-grid{
+    gap:20px;
+}
+
+.card{
+    width:45%;
+}
+
+}
+
+/* Mobile Phones */
+@media (max-width:768px){
+
+header{
+    padding:15px;
+}
+
+nav{
+    flex-direction:column;
+    text-align:center;
+}
+
+nav ul{
+    flex-direction:column;
+    margin-top:15px;
+}
+
+nav ul li{
+    margin:10px 0;
+}
+
+.banner{
+    padding:40px 15px;
+}
+
+.banner h1{
+    font-size:30px;
+}
+
+.banner p{
+    font-size:16px;
+}
+
+.products{
+    padding:30px 15px;
+}
+
+.product-grid{
+    flex-direction:column;
+    align-items:center;
+}
+
+.card{
+    width:100%;
+    max-width:350px;
+}
+
+footer{
+    padding:15px;
+    font-size:14px;
+}
+
+.whatsapp{
+    width:55px;
+    height:55px;
+    font-size:28px;
+}
+
+}
+
+/* Large Screens */
+@media (min-width:1200px){
+
+.product-grid{
+    max-width:1200px;
+    margin:auto;
+}
+
+.card{
+    width:280px;
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<header><h1>Pool Chemicals</h1><ul></header>
+
+<div class="container">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=800&q=80">
+<h3>Chlorine Tablets</h3>
+<p>Keeps pool water clean and safe.</p>
+<div class="price">$30</div>
+<a class="btn" href="https://wa.me/254700123456?text=Quote for Chlorine Tablets">Get Quote</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=800&q=80">
+<h3>Algaecide</h3>
+<p>Prevents algae growth in swimming pools.</p>
+<div class="price">$40</div>
+<a class="btn" href="https://wa.me/254700123456?text=Quote for Algaecide">Get Quote</a>
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact Us | AquaTech Pools</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f9fc;
+}
+
+header{
+background:#0066cc;
+color:white;
+padding:20px 50px;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+}
+
+
+.contact{
+padding:60px 20px;
+text-align:center;
+}
+
+.contact h1{
+color:#0077b6;
+font-size:40px;
+margin-bottom:20px;
+}
+
+
+.contact-box{
+background:white;
+max-width:600px;
+margin:auto;
+padding:40px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+
+.contact-box p{
+font-size:18px;
+margin:15px;
+}
+
+
+.btn{
+display:inline-block;
+background:#25D366;
+color:white;
+padding:15px 30px;
+border-radius:5px;
+text-decoration:none;
+font-weight:bold;
+margin-top:20px;
+}
+
+
+footer{
+background:#023e8a;
+color:white;
+text-align:center;
+padding:20px;
+}
+/* ===========================
+   Responsive Design
+=========================== */
+
+/* Tablets */
+@media (max-width: 992px){
+
+header{
+    padding:15px 20px;
+}
+
+nav{
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.banner h1{
+    font-size:36px;
+}
+
+.product-grid{
+    gap:20px;
+}
+
+.card{
+    width:45%;
+}
+
+}
+
+/* Mobile Phones */
+@media (max-width:768px){
+
+header{
+    padding:15px;
+}
+
+nav{
+    flex-direction:column;
+    text-align:center;
+}
+
+nav ul{
+    flex-direction:column;
+    margin-top:15px;
+}
+
+nav ul li{
+    margin:10px 0;
+}
+
+.banner{
+    padding:40px 15px;
+}
+
+.banner h1{
+    font-size:30px;
+}
+
+.banner p{
+    font-size:16px;
+}
+
+.products{
+    padding:30px 15px;
+}
+
+.product-grid{
+    flex-direction:column;
+    align-items:center;
+}
+
+.card{
+    width:100%;
+    max-width:350px;
+}
+
+footer{
+    padding:15px;
+    font-size:14px;
+}
+
+.whatsapp{
+    width:55px;
+    height:55px;
+    font-size:28px;
+}
+
+}
+
+/* Large Screens */
+@media (min-width:1200px){
+
+.product-grid{
+    max-width:1200px;
+    margin:auto;
+}
+
+.card{
+    width:280px;
+}
+
+}
+</style>
+
+</head>
+
+
+<body>
+
+<header>
+
+<nav>
+
+<h2>AquaTech Pools</h2>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="products.html">Products</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+</nav>
+
+</header>
+
+
+
+<section class="contact">
+
+<h1>Contact Us</h1>
+
+
+<div class="contact-box">
+
+<p>📍 Location: Nairobi, Kenya</p>
+
+<p>📞 Phone: +254 700 123 456</p>
+
+<p>📧 Email: sales@aquatechpools.com</p>
+
+<p>
+Need pool equipment or a quotation?
+Contact us directly on WhatsApp.
+</p>
+
+
+<a class="btn" 
+href="https://wa.me/254700123456?text=Hello%20AquaTech,%20I%20need%20a%20quotation%20for%20pool%20products."
+target="_blank">
+
+💬 Chat on WhatsApp
+
+</a>
+
+
+</div>
+
+</section>
+
+
+
+<footer>
+
+<p>© 2026 AquaTech Pools | All Rights Reserved</p>
+
+</footer>
+
+
+</body>
+</html>
